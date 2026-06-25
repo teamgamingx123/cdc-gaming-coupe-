@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDC Gaming Cup 2026 - Tournoi Fortnite à Cachan</title>
+    <meta name="description" content="Tournoi esport Fortnite à Cachan du 17 au 19 octobre 2026. 5000€ de cashprize !">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #9b59b6; --secondary: #e74c3c; --accent: #f1c40f;
+            --dark: #0a0a0a; --darker: #050505; --light: #ffffff;
+            --gray: #1a1a1a; --success: #2ecc71;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--darker); color: var(--light); line-height: 1.6; }
+        nav { position: fixed; top: 0; width: 100%; background: #0a0a0a; z-index: 1000; padding: 1rem 5%; border-bottom: 2px solid var(--primary); }
+        .nav-container { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.8rem; font-weight: bold; color: var(--primary); cursor: pointer; }
+        .nav-links { display: flex; gap: 1.5rem; list-style: none; flex-wrap: wrap; }
+        .nav-links a { color: var(--light); text-decoration: none; font-weight: 500; }
+        .nav-links a:hover { color: var(--primary); }
+        .hero { margin-top: 65px; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--darker) 0%, #1a0a2e 100%); padding: 2rem; }
+        .hero-content { text-align: center; max-width: 1200px; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 1rem; text-transform: uppercase; color: var(--accent); letter-spacing: 2px; }
+        .hero-subtitle { font-size: 1.5rem; margin-bottom: 2rem; color: var(--primary); font-weight: 600; }
+        .hero-description { max-width: 800px; margin: 0 auto 2rem; font-size: 1.1rem; line-height: 1.8; color: #ccc; }
+        .countdown { display: flex; justify-content: center; gap: 1.5rem; margin: 2rem 0; flex-wrap: wrap; }
+        .countdown-item { background: #1a1a1a; border: 2px solid var(--primary); border-radius: 10px; padding: 1rem 1.5rem; min-width: 100px; text-align: center; }
+        .countdown-number { font-size: 2.5rem; font-weight: bold; color: var(--accent); display: block; }
+        .countdown-label { font-size: 0.85rem; color: #aaa; text-transform: uppercase; }
+        .btn-group { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem; }
+        .btn { padding: 0.8rem 2rem; font-size: 1rem; border: none; border-radius: 50px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; font-weight: bold; text-transform: uppercase; transition: background 0.2s; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-primary:hover { background: #8e44ad; }
+        .btn-secondary { background: transparent; color: var(--light); border: 2px solid var(--primary); }
+        .btn-secondary:hover { background: var(--primary); }
+        .btn-accent { background: var(--accent); color: var(--dark); }
+        .btn-accent:hover { background: #f39c12; }
+        section { padding: 4rem 5%; max-width: 1400px; margin: 0 auto; }
+        .section-title { font-size: 2.2rem; text-align: center; margin-bottom: 2rem; }
+        .section-title::after { content: ''; display: block; width: 100px; height: 3px; background: var(--primary); margin: 0.8rem auto; }
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+        .info-card { background: var(--gray); padding: 1.5rem; border-radius: 10px; border: 1px solid var(--primary); text-align: center; }
+        .info-card i { font-size: 2rem; color: var(--accent); margin-bottom: 0.8rem; }
+        .info-card h3 { color: var(--primary); margin-bottom: 0.5rem; }
+        .tournament { background: var(--gray); border-radius: 15px; padding: 2rem; border: 1px solid rgba(155, 89, 182, 0.3); }
+        .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+        .news-card { background: var(--gray); border-radius: 10px; overflow: hidden; border: 1px solid var(--primary); }
+        .news-image { height: 150px; background: var(--primary); display: flex; align-items: center; justify-content: center; font-size: 2.5rem; }
+        .news-content { padding: 1.2rem; }
+        .news-date { color: var(--accent); font-size: 0.85rem; margin-bottom: 0.3rem; }
+        .news-title { font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--primary); }
+        .prizes { background: var(--gray); border-radius: 15px; padding: 3rem 2rem; text-align: center; border: 2px solid var(--accent); }
+        .prize-pool { font-size: 3rem; color: var(--accent); margin: 1rem 0; font-weight: bold; }
+        .partners-grid { display: flex; justify-content: center; align-items: center; gap: 2rem; flex-wrap: wrap; margin-top: 1.5rem; }
+        .partner-logo { width: 150px; height: 100px; background: var(--gray); border-radius: 10px; display: flex; align-items: center; justify-content: center; border: 2px solid var(--primary); }
+        .partner-logo i { font-size: 2.5rem; color: var(--primary); }
+        .teams-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+        .team-card { background: var(--gray); border-radius: 10px; overflow: hidden; border: 1px solid var(--primary); }
+        .team-header { background: var(--primary); padding: 1.5rem; text-align: center; }
+        .team-body { padding: 1.5rem; }
+        .team-logo { width: 80px; height: 80px; background: var(--dark); border-radius: 50%; margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center; border: 2px solid var(--accent); font-size: 2rem; }
+        .kop-section { background: var(--primary); border-radius: 15px; padding: 3rem; text-align: center; margin: 2rem auto; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+        .gallery-item { aspect-ratio: 16/9; background: var(--gray); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; border: 1px solid var(--primary); }
+        .day-tabs { display: flex; justify-content: center; gap: 1rem; margin-bottom: 
